@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accessible Student Portal</title>
+  <style>
+    body { font-size: 18px; line-height: 1.6; font-family: Arial, sans-serif; color: #111; background: #fff; }
+    .skip { position: absolute; left: -999px; }
+    .skip:focus { left: 10px; top: 10px; background: #ffeb3b; padding: 8px; }
+    a:focus, button:focus, input:focus, select:focus, textarea:focus {
+      outline: 3px solid #0057d9; outline-offset: 2px;
+    }
+    nav ul { list-style: none; padding: 0; display: flex; gap: 20px; }
+    .btn { background: #0b3d91; color: #fff; padding: 10px 18px; border: 0; font-size: 18px; }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+  <header>
+    <h1>Chitkara University Student Portal</h1>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="#main">Home</a></li>
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main" tabindex="-1">
+    <section aria-labelledby="courses">
+      <h2 id="courses">Our Courses</h2>
+      <figure>
+        <img src="campus.jpg" width="320" alt="Students walking in front of the university main building">
+        <figcaption>University campus</figcaption>
+      </figure>
+    </section>
+    <section aria-labelledby="contact">
+      <h2 id="contact">Contact Form</h2>
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Your details</legend>
+          <p><label for="fn">Full name <span aria-hidden="true">*</span></label><br>
+             <input id="fn" name="fn" type="text" required aria-required="true"></p>
+          <p><label for="em">Email address</label><br>
+             <input id="em" name="em" type="email" aria-describedby="emhelp">
+             <small id="emhelp">We will never share your email.</small></p>
+          <p><label for="ms">Message</label><br>
+             <textarea id="ms" name="ms" rows="4" cols="40"></textarea></p>
+        </fieldset>
+        <button class="btn" type="submit">Send message</button>
+      </form>
+      <p role="status" aria-live="polite" id="status"></p>
+    </section>
+  </main>
+  <footer><p>&copy; 2026 Muskan - Chitkara University</p></footer>
+</body>
+</html>

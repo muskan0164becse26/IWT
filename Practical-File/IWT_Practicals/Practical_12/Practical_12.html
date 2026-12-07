@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Practical 12 - Code</title>
+  <style>
+    body {
+      margin: 24px;
+      background: #ffffff;
+      color: #111111;
+      font-family: "Courier New", Courier, monospace;
+      font-size: 12pt;
+      line-height: 1.45;
+    }
+    pre {
+      margin: 0;
+      padding: 0;
+      background: #ffffff;
+      color: #111111;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      font: inherit;
+    }
+  </style>
+</head>
+<body>
+<pre>Code
+&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+  &lt;meta charset=&quot;UTF-8&quot;&gt;
+  &lt;title&gt;Student Profile - CSS Selectors&lt;/title&gt;
+  &lt;style&gt;
+    /* Inheritance: children inherit font &amp; colour from body*/
+    body { font-family: Arial, sans-serif; color: #333; }
+    /* Element selector */
+    h1 { color: #1a237e; }
+    p  { font-size: 17px; }
+    /* Class selector */
+    .info { background: #e3f2fd; padding: 8px; }
+    /* ID selector */
+    #name { color: crimson; }
+    /* Attribute selectors */
+    a[target=&quot;_blank&quot;] { color: green; }
+    input[type=&quot;text&quot;] { border: 2px solid navy; }
+    /* Combined / descendant / child / group selectors */
+    div.card p { font-style: italic; }
+    div.card &gt; h2 { text-decoration: underline; }
+    h3, h4 { color: teal; }
+    /* Specificity demo: same element, three rules */
+    p.demo { color: blue; }          /* class  -&gt; 0,1,1 */
+    #special { color: orange; }      /* id     -&gt; 1,0,0 (wins over class) */
+    p { color: gray; }               /* element-&gt; 0,0,1 (lowest) */
+    p.imp { color: red !important; } /* !important overrides everything */
+  &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;Student Profile&lt;/h1&gt;
+  &lt;p id=&quot;name&quot;&gt;Name: Muskan&lt;/p&gt;
+  &lt;p class=&quot;info&quot;&gt;Course: B.Tech CSE (Core), Chitkara University&lt;/p&gt;
+  &lt;div class=&quot;card&quot;&gt;
+    &lt;h2&gt;About&lt;/h2&gt;
+    &lt;p&gt;I like web design and programming.&lt;/p&gt;
+  &lt;/div&gt;
+  &lt;h3&gt;Skills&lt;/h3&gt;
+  &lt;h4&gt;HTML, CSS&lt;/h4&gt;
+  &lt;p&gt;&lt;a href=&quot;https://www.chitkara.edu.in&quot; target=&quot;_blank&quot;&gt;University Website&lt;/a&gt;&lt;/p&gt;
+  &lt;p&gt;Nickname: &lt;input type=&quot;text&quot; value=&quot;Muskan&quot;&gt;&lt;/p&gt;
+  &lt;p class=&quot;demo&quot;&gt;Blue by class selector.&lt;/p&gt;
+  &lt;p class=&quot;demo&quot; id=&quot;special&quot;&gt;Orange: ID beats class.&lt;/p&gt;
+  &lt;p class=&quot;demo imp&quot;&gt;Red: !important beats ID.&lt;/p&gt;
+  &lt;p&gt;Gray by element selector (inherits body font).&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Practical 11 - Code</title>
+  <style>
+    body {
+      margin: 24px;
+      background: #ffffff;
+      color: #111111;
+      font-family: "Courier New", Courier, monospace;
+      font-size: 12pt;
+      line-height: 1.45;
+    }
+    pre {
+      margin: 0;
+      padding: 0;
+      background: #ffffff;
+      color: #111111;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      font: inherit;
+    }
+  </style>
+</head>
+<body>
+<pre>index.html
+&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+  &lt;meta charset=&quot;UTF-8&quot;&gt;
+  &lt;title&gt;Types of CSS&lt;/title&gt;
+  &lt;!-- External CSS --&gt;
+  &lt;link rel=&quot;stylesheet&quot; href=&quot;style.css&quot;&gt;
+  &lt;!-- Internal CSS --&gt;
+  &lt;style&gt;
+    /* Element selector */
+    h2 { color: hsl(150, 60%, 30%); font-size: 1.6em; text-decoration: underline; }
+    p  { width: 80%; margin: 10px auto; font-size: 18px; text-align: justify; }
+    /* ID selector */
+    #box { width: 50vw; margin: 20px auto; padding: 2rem;
+           background: #ffe082; border: 2px dashed #ff6f00; }
+    /* Class selector */
+    .big { font-size: 150%; font-weight: bold; text-shadow: 2px 2px 3px grey; }
+  &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;CSS Demonstration by Muskan&lt;/h1&gt;
+  &lt;h2&gt;Internal CSS&lt;/h2&gt;
+  &lt;p&gt;This paragraph is styled by the internal style sheet.&lt;/p&gt;
+  &lt;h2&gt;External CSS&lt;/h2&gt;
+  &lt;p class=&quot;note&quot;&gt;This paragraph uses the .note class from style.css.&lt;/p&gt;
+  &lt;h2&gt;Inline CSS&lt;/h2&gt;
+  &lt;p style=&quot;color: purple; background-color: #e1bee7; font-family: Georgia, serif;&quot;&gt;
+    This paragraph is styled using the inline style attribute.
+  &lt;/p&gt;
+  &lt;div id=&quot;box&quot;&gt;&lt;p class=&quot;big&quot;&gt;Units: px, em, rem, %, vw&lt;/p&gt;&lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+style.css (external CSS)
+body {
+  background-color: #f0f4f8;
+  font-family: &quot;Trebuchet MS&quot;, sans-serif;
+  font-size: 16px;
+}
+h1 {
+  color: #0d47a1;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+.note {
+  color: rgb(183, 28, 28);
+  font-style: italic;
+  line-height: 1.8; }</pre>
+</body>
+</html>

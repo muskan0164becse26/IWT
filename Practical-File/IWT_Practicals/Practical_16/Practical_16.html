@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Practical 16 - Code</title>
+  <style>
+    body {
+      margin: 24px;
+      background: #ffffff;
+      color: #111111;
+      font-family: "Courier New", Courier, monospace;
+      font-size: 12pt;
+      line-height: 1.45;
+    }
+    pre {
+      margin: 0;
+      padding: 0;
+      background: #ffffff;
+      color: #111111;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      font: inherit;
+    }
+  </style>
+</head>
+<body>
+<pre>Code
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+    &lt;title&gt;CSS Pseudo Classes and Elements&lt;/title&gt;
+    &lt;style&gt;
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eaf1ff;
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+        }
+        h1 {
+            color: #243b70;
+        }
+        /* ::before pseudo-element */
+        h1::before {
+            content: &quot;★ &quot;;
+            color: orange;
+        }
+        /* ::after pseudo-element */
+        h1::after {
+            content: &quot; ★&quot;;
+            color: orange;
+        }
+        .container {
+            background: white;
+            max-width: 600px;
+            margin: 30px auto;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px #bbb;
+        }
+        /* Decorative line using ::after */
+        h2::after {
+            content: &quot;&quot;;
+            display: block;
+            width: 80px;
+            height: 4px;
+            background: orange;
+            margin: 10px auto;
+        }
+        /* List styling */
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+        li {
+            background: #eaf1ff;
+            padding: 15px;
+            margin: 10px;
+            border-radius: 6px;
+        }
+        /* :first-child pseudo-class */
+        li:first-child {
+            background: #c8ddff;
+            font-weight: bold;
+        }
+        /* :nth-child pseudo-class */
+        li:nth-child(even) {
+            border-left: 5px solid orange;
+        }
+        /* ::before pseudo-element */
+        li::before {
+            content: &quot;✔ &quot;;
+            color: green;
+            font-weight: bold;
+        }
+        /* Button hover pseudo-class */
+        button {
+            background: #293f75;
+            color: white;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        button:hover {
+            background: orange;
+            color: black;
+        }
+        /* Button active pseudo-class */
+        button:active {
+            transform: scale(0.95);
+        }
+        /* Input focus pseudo-class */
+        input {
+            padding: 12px;
+            width: 80%;
+            border: 2px solid #ccc;
+            border-radius: 6px;
+        }
+        input:focus {
+            border-color: #293f75;
+            outline: none;
+            background: #f0f5ff;
+        }
+        /* Footer using ::before and ::after */
+        .footer::before {
+            content: &quot;★ &quot;;
+            color: orange;
+        }
+        .footer::after {
+            content: &quot; ★&quot;;
+            color: orange;
+        }
+    &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;CSS Pseudo Classes and Elements&lt;/h1&gt;
+    &lt;div class=&quot;container&quot;&gt;
+        &lt;h2&gt;Welcome to CSS&lt;/h2&gt;
+        &lt;p&gt;
+            Pseudo-classes and pseudo-elements
+            are used to style HTML elements.
+        &lt;/p&gt;
+        &lt;h3&gt;Types of CSS Selectors&lt;/h3&gt;
+        &lt;ul&gt;
+            &lt;li&gt;First Child Selector&lt;/li&gt;
+            &lt;li&gt;Hover Selector&lt;/li&gt;
+            &lt;li&gt;Focus Selector&lt;/li&gt;
+            &lt;li&gt;Active Selector&lt;/li&gt;
+        &lt;/ul&gt;
+        &lt;h3&gt;Enter Your Name&lt;/h3&gt;
+        &lt;input type=&quot;text&quot; placeholder=&quot;Enter your name&quot;&gt;
+        &lt;br&gt;&lt;br&gt;
+        &lt;button onclick=&quot;alert(&#x27;Welcome to CSS!&#x27;)&quot;&gt;
+            Click Me
+        &lt;/button&gt;
+        &lt;br&gt;&lt;br&gt;
+        &lt;p class=&quot;footer&quot;&gt;
+            Learn CSS and Design Beautiful Webpages
+        &lt;/p&gt;
+    &lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+</body>
+</html>

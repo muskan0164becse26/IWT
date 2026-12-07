@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Practical 14 - Code</title>
+  <style>
+    body {
+      margin: 24px;
+      background: #ffffff;
+      color: #111111;
+      font-family: "Courier New", Courier, monospace;
+      font-size: 12pt;
+      line-height: 1.45;
+    }
+    pre {
+      margin: 0;
+      padding: 0;
+      background: #ffffff;
+      color: #111111;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      font: inherit;
+    }
+  </style>
+</head>
+<body>
+<pre>Code
+&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+
+&lt;head&gt;
+    &lt;meta charset=&quot;UTF-8&quot;&gt;
+    &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
+
+    &lt;title&gt;Campus Cafe&lt;/title&gt;
+
+    &lt;style&gt;
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fff8e7;
+        }
+
+        /* Header */
+        header {
+            background-color: #e85d04;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        header h1 {
+            font-size: 24px;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #c43e00;
+            text-align: center;
+            padding: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 12px;
+            font-size: 13px;
+        }
+
+        nav a:hover {
+            color: yellow;
+        }
+
+        /* Flexbox Container */
+        .menu-container {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: stretch;
+            gap: 15px;
+            padding: 20px;
+        }
+
+        /* Food Cards */
+        .food-card {
+            background-color: white;
+            width: 190px;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+            transition: transform 0.3s;
+        }
+
+        .food-card:hover {
+            transform: translateY(-5px);
+        }
+
+        /* Smaller Food Images */
+        .food-card img {
+            width: 100%;
+            height: 90px;
+            object-fit: cover;
+            display: block;
+        }
+
+        /* Food Information */
+        .food-info {
+            padding: 10px;
+        }
+
+        .food-info h3 {
+            color: #e85d04;
+            font-size: 15px;
+            margin-bottom: 6px;
+        }
+
+        .food-info p {
+            font-size: 12px;
+            color: #444;
+            min-height: 30px;
+        }
+
+        .price {
+            text-align: right;
+            font-weight: bold;
+            font-size: 12px;
+            margin-top: 8px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #e85d04;
+            color: white;
+            text-align: center;
+            padding: 12px;
+            margin-top: 15px;
+        }
+
+        /* Tablet */
+        @media (max-width: 768px) {
+
+            .food-card {
+                width: 45%;
+            }
+
+        }
+
+        /* Mobile */
+        @media (max-width: 480px) {
+
+            header h1 {
+                font-size: 20px;
+            }
+
+            nav a {
+                margin: 5px;
+                font-size: 11px;
+            }
+
+            .food-card {
+                width: 100%;
+            }
+
+            .food-card img {
+                height: 120px;
+            }
+
+        }
+
+    &lt;/style&gt;
+
+&lt;/head&gt;
+
+&lt;body&gt;
+
+    &lt;!-- Header --&gt;
+    &lt;header&gt;
+        &lt;h1&gt;Campus Cafe&lt;/h1&gt;
+        &lt;p&gt;Delicious Food, Happy Moments!&lt;/p&gt;
+    &lt;/header&gt;
+
+    &lt;!-- Navigation --&gt;
+    &lt;nav&gt;
+        &lt;a href=&quot;#starters&quot;&gt;Starters&lt;/a&gt;
+        &lt;a href=&quot;#maincourse&quot;&gt;Main Course&lt;/a&gt;
+        &lt;a href=&quot;#drinks&quot;&gt;Drinks&lt;/a&gt;
+        &lt;a href=&quot;#desserts&quot;&gt;Desserts&lt;/a&gt;
+    &lt;/nav&gt;
+
+    &lt;!-- Food Menu --&gt;
+    &lt;div class=&quot;menu-container&quot;&gt;
+
+        &lt;!-- Veg Burger --&gt;
+        &lt;div class=&quot;food-card&quot; id=&quot;starters&quot;&gt;
+
+            &lt;img src=&quot;https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400&quot;
+                 alt=&quot;Veg Burger&quot;&gt;
+
+            &lt;div class=&quot;food-info&quot;&gt;
+                &lt;h3&gt;Veg Burger&lt;/h3&gt;
+                &lt;p&gt;Crispy patty with fresh veggies and cheese.&lt;/p&gt;
+                &lt;div class=&quot;price&quot;&gt;₹ 80&lt;/div&gt;
+            &lt;/div&gt;
+
+        &lt;/div&gt;
+
+        &lt;!-- Paneer Wrap --&gt;
+        &lt;div class=&quot;food-card&quot;&gt;
+
+            &lt;img src=&quot;https://images.unsplash.com/photo-1626700051175-6818013e1d4f?w=400&quot;
+                 alt=&quot;Paneer Wrap&quot;&gt;
+
+            &lt;div class=&quot;food-info&quot;&gt;
+                &lt;h3&gt;Paneer Wrap&lt;/h3&gt;
+                &lt;p&gt;Soft wrap filled with spicy paneer.&lt;/p&gt;
+                &lt;div class=&quot;price&quot;&gt;₹ 90&lt;/div&gt;
+            &lt;/div&gt;
+
+        &lt;/div&gt;
+
+        &lt;!-- Pasta --&gt;
+        &lt;div class=&quot;food-card&quot; id=&quot;maincourse&quot;&gt;
+
+            &lt;img src=&quot;https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=400&quot;
+                 alt=&quot;Pasta&quot;&gt;
+
+            &lt;div class=&quot;food-info&quot;&gt;
+                &lt;h3&gt;Pasta&lt;/h3&gt;
+                &lt;p&gt;White sauce pasta with herbs.&lt;/p&gt;
+                &lt;div class=&quot;price&quot;&gt;₹ 120&lt;/div&gt;
+            &lt;/div&gt;
+
+        &lt;/div&gt;
+
+        &lt;!-- Cold Coffee --&gt;
+        &lt;div class=&quot;food-card&quot; id=&quot;drinks&quot;&gt;
+
+            &lt;img src=&quot;https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=400&quot;
+                 alt=&quot;Cold Coffee&quot;&gt;
+
+            &lt;div class=&quot;food-info&quot;&gt;
+                &lt;h3&gt;Cold Coffee&lt;/h3&gt;
+                &lt;p&gt;Chilled coffee topped with ice cream.&lt;/p&gt;
+                &lt;div class=&quot;price&quot;&gt;₹ 70&lt;/div&gt;
+            &lt;/div&gt;
+
+        &lt;/div&gt;
+
+        &lt;!-- French Fries --&gt;
+        &lt;div class=&quot;food-card&quot;&gt;
+
+            &lt;img src=&quot;https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=400&quot;
+                 alt=&quot;French Fries&quot;&gt;
+
+            &lt;div class=&quot;food-info&quot;&gt;
+                &lt;h3&gt;French Fries&lt;/h3&gt;
+                &lt;p&gt;Golden salted fries with dip.&lt;/p&gt;
+                &lt;div class=&quot;price&quot;&gt;₹ 60&lt;/div&gt;
+            &lt;/div&gt;
+
+        &lt;/div&gt;
+
+        &lt;!-- Brownie --&gt;
+        &lt;div class=&quot;food-card&quot; id=&quot;desserts&quot;&gt;
+
+            &lt;imgsrc=&quot;https://images.unsplash.com/photo-1606313564200e75d5e30476c?w=400&quot;
+                 alt=&quot;Brownie&quot;&gt;
+
+            &lt;div class=&quot;food-info&quot;&gt;
+                &lt;h3&gt;Brownie&lt;/h3&gt;
+                &lt;p&gt;Warm chocolate brownie.&lt;/p&gt;
+                &lt;div class=&quot;price&quot;&gt;₹ 75&lt;/div&gt;
+            &lt;/div&gt;
+
+        &lt;/div&gt;
+
+    &lt;/div&gt;
+
+    &lt;!-- Footer --&gt;
+    &lt;footer&gt;
+        &lt;p&gt;© 2026 Campus Cafe | All Rights Reserved&lt;/p&gt;
+    &lt;/footer&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+</body>
+</html>

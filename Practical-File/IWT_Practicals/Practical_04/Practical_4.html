@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Practical 4 - Code</title>
+  <style>
+    body {
+      margin: 24px;
+      background: #ffffff;
+      color: #111111;
+      font-family: "Courier New", Courier, monospace;
+      font-size: 12pt;
+      line-height: 1.45;
+    }
+    pre {
+      margin: 0;
+      padding: 0;
+      background: #ffffff;
+      color: #111111;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      font: inherit;
+    }
+  </style>
+</head>
+<body>
+<pre>Code
+&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+  &lt;meta charset=&quot;UTF-8&quot;&gt;
+  &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+  &lt;title&gt;Course Information&lt;/title&gt;
+  &lt;style&gt;
+    body { margin: 0; font-family: Arial, sans-serif; background: #f0f4f8; color: #222; }
+    header { padding: 20px; text-align: center; background: #0d47a1; color: white; }
+    nav { display: flex; justify-content: center; gap: 25px; padding: 12px; background: white; }
+    nav a { color: #0d47a1; font-weight: bold; text-decoration: none; }
+    nav a:hover { text-decoration: underline; }
+    section { max-width: 700px; margin: 20px auto; padding: 15px 25px; background: white; }
+    h2 { color: #0d47a1; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { border: 1px solid #999; padding: 8px; text-align: left; }
+    th { background: #0d47a1; color: white; }
+    footer { padding: 15px; text-align: center; background: #1a1a2e; color: white; }
+  &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;header&gt;
+    &lt;h1 id=&quot;top&quot;&gt;Course Information&lt;/h1&gt;
+    &lt;p&gt;B.Tech CSE, Chitkara University&lt;/p&gt;
+  &lt;/header&gt;
+  &lt;!-- Navigation links --&gt;
+  &lt;nav&gt;
+    &lt;a href=&quot;#overview&quot;&gt;Overview&lt;/a&gt;
+    &lt;a href=&quot;#subjects&quot;&gt;Subjects&lt;/a&gt;
+    &lt;a href=&quot;#schedule&quot;&gt;Schedule&lt;/a&gt;
+    &lt;a href=&quot;#links&quot;&gt;Useful Links&lt;/a&gt;
+  &lt;/nav&gt;
+  &lt;section id=&quot;overview&quot;&gt;
+    &lt;h2&gt;Course Overview&lt;/h2&gt;
+    &lt;p&gt;The B.Tech CSE program teaches the following skills:&lt;/p&gt;
+    &lt;!-- Unordered list --&gt;
+    &lt;ul&gt;
+      &lt;li&gt;Programming&lt;/li&gt;
+      &lt;li&gt;Web Technology&lt;/li&gt;
+      &lt;li&gt;Databases&lt;/li&gt;
+      &lt;li&gt;Networking&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/section&gt;
+  &lt;section id=&quot;subjects&quot;&gt;
+    &lt;h2&gt;Subjects by Semester&lt;/h2&gt;
+    &lt;!-- Ordered list with nested lists --&gt;
+    &lt;ol&gt;
+      &lt;li&gt;Semester 1
+        &lt;ul&gt;
+          &lt;li&gt;Programming in C&lt;/li&gt;
+          &lt;li&gt;Mathematics&lt;/li&gt;
+          &lt;li&gt;Physics&lt;/li&gt;
+        &lt;/ul&gt;
+      &lt;/li&gt;
+      &lt;li&gt;Semester 2
+        &lt;ul&gt;
+          &lt;li&gt;Data Structures&lt;/li&gt;
+          &lt;li&gt;Internet and Web Technology&lt;/li&gt;
+          &lt;li&gt;Digital Electronics&lt;/li&gt;
+        &lt;/ul&gt;
+      &lt;/li&gt;
+      &lt;li&gt;Semester 3
+        &lt;ol type=&quot;a&quot;&gt;
+          &lt;li&gt;Database Management&lt;/li&gt;
+          &lt;li&gt;Operating Systems&lt;/li&gt;
+          &lt;li&gt;Object Oriented Programming&lt;/li&gt;
+        &lt;/ol&gt;
+      &lt;/li&gt;
+    &lt;/ol&gt;
+  &lt;/section&gt;
+  &lt;section id=&quot;schedule&quot;&gt;
+    &lt;h2&gt;Weekly Schedule&lt;/h2&gt;
+    &lt;table&gt;
+      &lt;caption&gt;Sample timetable&lt;/caption&gt;
+      &lt;thead&gt;
+        &lt;tr&gt;&lt;th&gt;Day&lt;/th&gt;&lt;th&gt;Subject&lt;/th&gt;&lt;th&gt;Time&lt;/th&gt;&lt;th&gt;Room&lt;/th&gt;&lt;/tr&gt;
+      &lt;/thead&gt;
+      &lt;tbody&gt;
+        &lt;tr&gt;&lt;td&gt;Monday&lt;/td&gt;&lt;td&gt;Programming in C&lt;/td&gt;&lt;td&gt;9:00 - 10:00        &lt;/td&gt;&lt;td&gt;A101&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;Tuesday&lt;/td&gt;&lt;td&gt;Web Technology&lt;/td&gt;&lt;td&gt;10:00 - 11:00&lt;/td&gt;&lt;td&gt;Lab 2 &lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;Wednesday&lt;/td&gt;&lt;td&gt;Data Structures&lt;/td&gt;&lt;td&gt;11:00-12:00 &lt;/td&gt;&lt;td&gt;A103&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;Thursday&lt;/td&gt;&lt;td&gt;Mathematics&lt;/td&gt;&lt;td&gt;9:00-10:00 &lt;/td&gt;&lt;td&gt;A101&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td colspan=&quot;4&quot;&gt;Friday: Practical sessions in the lab&lt;/td&gt;&lt;/tr&gt;
+      &lt;/tbody&gt;
+    &lt;/table&gt;
+  &lt;/section&gt;
+  &lt;section id=&quot;links&quot;&gt;
+    &lt;h2&gt;Useful Links&lt;/h2&gt;
+    &lt;ul&gt;
+      &lt;li&gt;&lt;a href=&quot;https://www.chitkara.edu.in&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;University website&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;a href=&quot;https://developer.mozilla.org&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;MDN Web Docs&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;a href=&quot;mailto:info@example.com&quot;&gt;Email the department&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;a href=&quot;#top&quot;&gt;Back to top&lt;/a&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/section&gt;
+  &lt;footer&gt;&amp;copy; 2026 Muskan | Course Information Page&lt;/footer&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+</body>
+</html>

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Pseudo Classes and Elements</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eaf1ff;
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+        }
+        h1 {
+            color: #243b70;
+        }
+        /* ::before pseudo-element */
+        h1::before {
+            content: "★ ";
+            color: orange;
+        }
+        /* ::after pseudo-element */
+        h1::after {
+            content: " ★";
+            color: orange;
+        }
+        .container {
+            background: white;
+            max-width: 600px;
+            margin: 30px auto;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px #bbb;
+        }
+        /* Decorative line using ::after */
+        h2::after {
+            content: "";
+            display: block;
+            width: 80px;
+            height: 4px;
+            background: orange;
+            margin: 10px auto;
+        }
+        /* List styling */
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+        li {
+            background: #eaf1ff;
+            padding: 15px;
+            margin: 10px;
+            border-radius: 6px;
+        }
+        /* :first-child pseudo-class */
+        li:first-child {
+            background: #c8ddff;
+            font-weight: bold;
+        }
+        /* :nth-child pseudo-class */
+        li:nth-child(even) {
+            border-left: 5px solid orange;
+        }
+        /* ::before pseudo-element */
+        li::before {
+            content: "✔ ";
+            color: green;
+            font-weight: bold;
+        }
+        /* Button hover pseudo-class */
+        button {
+            background: #293f75;
+            color: white;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        button:hover {
+            background: orange;
+            color: black;
+        }
+        /* Button active pseudo-class */
+        button:active {
+            transform: scale(0.95);
+        }
+        /* Input focus pseudo-class */
+        input {
+            padding: 12px;
+            width: 80%;
+            border: 2px solid #ccc;
+            border-radius: 6px;
+        }
+        input:focus {
+            border-color: #293f75;
+            outline: none;
+            background: #f0f5ff;
+        }
+        /* Footer using ::before and ::after */
+        .footer::before {
+            content: "★ ";
+            color: orange;
+        }
+        .footer::after {
+            content: " ★";
+            color: orange;
+        }
+    </style>
+</head>
+<body>
+    <h1>CSS Pseudo Classes and Elements</h1>
+    <div class="container">
+        <h2>Welcome to CSS</h2>
+        <p>
+            Pseudo-classes and pseudo-elements
+            are used to style HTML elements.
+        </p>
+        <h3>Types of CSS Selectors</h3>
+        <ul>
+            <li>First Child Selector</li>
+            <li>Hover Selector</li>
+            <li>Focus Selector</li>
+            <li>Active Selector</li>
+        </ul>
+        <h3>Enter Your Name</h3>
+        <input type="text" placeholder="Enter your name">
+        <br><br>
+        <button onclick="alert('Welcome to CSS!')">
+            Click Me
+        </button>
+        <br><br>
+        <p class="footer">
+            Learn CSS and Design Beautiful Webpages
+        </p>
+    </div>
+</body>
+</html>

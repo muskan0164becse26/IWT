@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Practical 7 - Code</title>
+  <style>
+    body {
+      margin: 24px;
+      background: #ffffff;
+      color: #111111;
+      font-family: "Courier New", Courier, monospace;
+      font-size: 12pt;
+      line-height: 1.45;
+    }
+    pre {
+      margin: 0;
+      padding: 0;
+      background: #ffffff;
+      color: #111111;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      font: inherit;
+    }
+  </style>
+</head>
+<body>
+<pre>Code
+&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+  &lt;meta charset=&quot;UTF-8&quot;&gt;
+  &lt;title&gt;Registration with Validation&lt;/title&gt;
+  &lt;style&gt;
+    input:invalid { border: 2px solid red; }
+    input:valid   { border: 2px solid green; }
+  &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;Student Registration (with Validation)&lt;/h1&gt;
+  &lt;form action=&quot;#&quot; method=&quot;post&quot;&gt;
+    &lt;p&gt;Name:
+      &lt;input type=&quot;text&quot; name=&quot;name&quot; required minlength=&quot;3&quot; maxlength=&quot;30&quot;
+             pattern=&quot;[A-Za-z ]+&quot; title=&quot;Only letters and spaces (3-30)&quot;&gt;
+    &lt;/p&gt;
+    &lt;p&gt;Email:
+      &lt;input type=&quot;email&quot; name=&quot;email&quot; required&gt;
+    &lt;/p&gt;
+    &lt;p&gt;Password:
+      &lt;input type=&quot;password&quot; name=&quot;pass&quot; required minlength=&quot;8&quot;
+             pattern=&quot;(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}&quot;
+             title=&quot;Min 8 chars with upper, lower case and a digit&quot;&gt;
+    &lt;/p&gt;
+    &lt;p&gt;Mobile:
+      &lt;input type=&quot;tel&quot; name=&quot;mobile&quot; required pattern=&quot;[6-9][0-9]{9}&quot;
+             title=&quot;Enter valid 10 digit mobile number&quot;&gt;
+    &lt;/p&gt;
+    &lt;p&gt;Age:
+      &lt;input type=&quot;number&quot; name=&quot;age&quot; min=&quot;16&quot; max=&quot;30&quot; required&gt;
+    &lt;/p&gt;
+    &lt;p&gt;Date of Birth:
+      &lt;input type=&quot;date&quot; name=&quot;dob&quot; min=&quot;1996-01-01&quot; max=&quot;2010-12-31&quot; required&gt;
+    &lt;/p&gt;
+    &lt;p&gt;Percentage in 12th:
+      &lt;input type=&quot;number&quot; name=&quot;per&quot; min=&quot;45&quot; max=&quot;100&quot; step=&quot;0.01&quot;&gt;
+    &lt;/p&gt;
+    &lt;p&gt;Website:
+      &lt;input type=&quot;url&quot; name=&quot;site&quot; placeholder=&quot;https://&quot;&gt;
+    &lt;/p&gt;
+    &lt;p&gt;&lt;input type=&quot;checkbox&quot; required&gt; I agree to the terms and conditions&lt;/p&gt;
+    &lt;button type=&quot;submit&quot;&gt;Submit&lt;/button&gt;
+  &lt;/form&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+</body>
+</html>

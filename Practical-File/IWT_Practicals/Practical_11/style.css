@@ -1,0 +1,15 @@
+body {
+  background-color: #f0f4f8;
+  font-family: "Trebuchet MS", sans-serif;
+  font-size: 16px;
+}
+h1 {
+  color: #0d47a1;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+.note {
+  color: rgb(183, 28, 28);
+  font-style: italic;
+  line-height: 1.8; }

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Profile - CSS Selectors</title>
+  <style>
+    /* Inheritance: children inherit font & colour from body*/
+    body { font-family: Arial, sans-serif; color: #333; }
+    /* Element selector */
+    h1 { color: #1a237e; }
+    p  { font-size: 17px; }
+    /* Class selector */
+    .info { background: #e3f2fd; padding: 8px; }
+    /* ID selector */
+    #name { color: crimson; }
+    /* Attribute selectors */
+    a[target="_blank"] { color: green; }
+    input[type="text"] { border: 2px solid navy; }
+    /* Combined / descendant / child / group selectors */
+    div.card p { font-style: italic; }
+    div.card > h2 { text-decoration: underline; }
+    h3, h4 { color: teal; }
+    /* Specificity demo: same element, three rules */
+    p.demo { color: blue; }          /* class  -> 0,1,1 */
+    #special { color: orange; }      /* id     -> 1,0,0 (wins over class) */
+    p { color: gray; }               /* element-> 0,0,1 (lowest) */
+    p.imp { color: red !important; } /* !important overrides everything */
+  </style>
+</head>
+<body>
+  <h1>Student Profile</h1>
+  <p id="name">Name: Muskan</p>
+  <p class="info">Course: B.Tech CSE (Core), Chitkara University</p>
+  <div class="card">
+    <h2>About</h2>
+    <p>I like web design and programming.</p>
+  </div>
+  <h3>Skills</h3>
+  <h4>HTML, CSS</h4>
+  <p><a href="https://www.chitkara.edu.in" target="_blank">University Website</a></p>
+  <p>Nickname: <input type="text" value="Muskan"></p>
+  <p class="demo">Blue by class selector.</p>
+  <p class="demo" id="special">Orange: ID beats class.</p>
+  <p class="demo imp">Red: !important beats ID.</p>
+  <p>Gray by element selector (inherits body font).</p>
+</body>
+</html>

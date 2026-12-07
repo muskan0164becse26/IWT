@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Practical 18 - Code</title>
+  <style>
+    body {
+      margin: 24px;
+      background: #ffffff;
+      color: #111111;
+      font-family: "Courier New", Courier, monospace;
+      font-size: 12pt;
+      line-height: 1.45;
+    }
+    pre {
+      margin: 0;
+      padding: 0;
+      background: #ffffff;
+      color: #111111;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      font: inherit;
+    }
+  </style>
+</head>
+<body>
+<pre>Code
+&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+    &lt;meta charset=&quot;UTF-8&quot;&gt;
+    &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
+    &lt;title&gt;Student Portal Dashboard&lt;/title&gt;
+    &lt;!-- Bootstrap CSS --&gt;
+    &lt;link href=&quot;https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css&quot;
+          rel=&quot;stylesheet&quot;&gt;
+    &lt;style&gt;
+        body {
+            background-color: #f5f7fa;
+            font-family: Arial, sans-serif;
+        }
+        .navbar {
+            background-color: #3267e9;
+        }
+        .welcome {
+            background-color: #d9e6ff;
+            padding: 20px;
+            border-radius: 5px;
+        }
+        .welcome h2 {
+            color: #3267e9;
+        }
+        .dashboard-card {
+            background: white;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            padding: 20px;
+            text-align: center;
+            height: 100%;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+        .course-card {
+            background: white;
+            border: 1px solid #ddd;
+            padding: 15px;
+            border-radius: 6px;
+            height: 100%;
+        }
+        .profile-box {
+            background: white;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+        .profile-heading {
+            background: #3267e9;
+            color: white;
+            padding: 10px;
+        }
+    &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;!-- Navigation Bar --&gt;
+&lt;nav class=&quot;navbar navbar-expand-lg navbar-dark&quot;&gt;
+    &lt;div class=&quot;container&quot;&gt;
+        &lt;a class=&quot;navbar-brand fw-bold&quot; href=&quot;#&quot;&gt;
+            Student Portal
+        &lt;/a&gt;
+        &lt;button class=&quot;navbar-toggler&quot; type=&quot;button&quot;
+                data-bs-toggle=&quot;collapse&quot;
+                data-bs-target=&quot;#menu&quot;&gt;
+            &lt;span class=&quot;navbar-toggler-icon&quot;&gt;&lt;/span&gt;
+        &lt;/button&gt;
+        &lt;div class=&quot;collapse navbar-collapse&quot; id=&quot;menu&quot;&gt;
+            &lt;ul class=&quot;navbar-nav ms-auto&quot;&gt;
+                &lt;li class=&quot;nav-item&quot;&gt;
+                    &lt;a class=&quot;nav-link&quot; href=&quot;#&quot;&gt;Dashboard&lt;/a&gt;
+                &lt;/li&gt;
+                &lt;li class=&quot;nav-item&quot;&gt;
+                    &lt;a class=&quot;nav-link&quot; href=&quot;#&quot;&gt;Courses&lt;/a&gt;
+                &lt;/li&gt;
+                &lt;li class=&quot;nav-item&quot;&gt;
+                    &lt;a class=&quot;nav-link&quot; href=&quot;#&quot;&gt;Profile&lt;/a&gt;
+                &lt;/li&gt;
+                &lt;li class=&quot;nav-item&quot;&gt;
+                    &lt;a class=&quot;nav-link&quot; href=&quot;#&quot;&gt;Contact&lt;/a&gt;
+                &lt;/li&gt;
+            &lt;/ul&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+&lt;/nav&gt;
+&lt;div class=&quot;container my-4&quot;&gt;
+    &lt;!-- Welcome Section --&gt;
+    &lt;div class=&quot;welcome mb-4&quot;&gt;
+        &lt;h2 class=&quot;fw-bold&quot;&gt;Welcome, Student!&lt;/h2&gt;
+        &lt;p class=&quot;text-muted mb-0&quot;&gt;
+            Manage your courses, academic information
+            and student profile from one place.
+        &lt;/p&gt;
+    &lt;/div&gt;
+    &lt;!-- Dashboard Overview --&gt;
+    &lt;h3 class=&quot;fw-bold mb-3&quot;&gt;Dashboard Overview&lt;/h3&gt;
+    &lt;div class=&quot;row g-3 mb-4&quot;&gt;
+        &lt;!-- Enrolled Courses --&gt;
+        &lt;div class=&quot;col-12 col-md-6 col-lg-4&quot;&gt;
+            &lt;div class=&quot;dashboard-card&quot;&gt;
+                &lt;h5 class=&quot;text-primary&quot;&gt;Enrolled Courses&lt;/h5&gt;
+                &lt;h2 class=&quot;fw-bold&quot;&gt;5&lt;/h2&gt;
+                &lt;p class=&quot;text-muted&quot;&gt;Courses currently enrolled&lt;/p&gt;
+                &lt;button class=&quot;btn btn-primary btn-sm&quot;&gt;
+                    View Courses
+                &lt;/button&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+        &lt;!-- Attendance --&gt;
+        &lt;div class=&quot;col-12 col-md-6 col-lg-4&quot;&gt;
+            &lt;div class=&quot;dashboard-card&quot;&gt;
+                &lt;h5 class=&quot;text-success&quot;&gt;Attendance&lt;/h5&gt;
+                &lt;h2 class=&quot;fw-bold&quot;&gt;85%&lt;/h2&gt;
+                &lt;p class=&quot;text-muted&quot;&gt;Overall attendance&lt;/p&gt;
+                &lt;button class=&quot;btn btn-success btn-sm&quot;&gt;
+                    View Details
+                &lt;/button&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+        &lt;!-- Assignments --&gt;
+        &lt;div class=&quot;col-12 col-md-6 col-lg-4&quot;&gt;
+            &lt;div class=&quot;dashboard-card&quot;&gt;
+                &lt;h5 class=&quot;text-danger&quot;&gt;Assignments&lt;/h5&gt;
+                &lt;h2 class=&quot;fw-bold&quot;&gt;3&lt;/h2&gt;
+                &lt;p class=&quot;text-muted&quot;&gt;Pending assignments&lt;/p&gt;
+                &lt;button class=&quot;btn btn-danger btn-sm&quot;&gt;
+                    Check Assignments
+                &lt;/button&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+    &lt;!-- My Courses --&gt;
+    &lt;h3 class=&quot;fw-bold mb-3&quot;&gt;My Courses&lt;/h3&gt;
+    &lt;div class=&quot;row g-3 mb-4&quot;&gt;
+        &lt;div class=&quot;col-12 col-md-6 col-lg-4&quot;&gt;
+            &lt;div class=&quot;course-card&quot;&gt;
+                &lt;h5&gt;Web Development&lt;/h5&gt;
+                &lt;p class=&quot;text-muted&quot;&gt;
+                    Learn HTML, CSS, JavaScript and Bootstrap.
+                &lt;/p&gt;
+                &lt;span class=&quot;badge bg-primary&quot;&gt;In Progress&lt;/span&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+        &lt;div class=&quot;col-12 col-md-6 col-lg-4&quot;&gt;
+            &lt;div class=&quot;course-card&quot;&gt;
+                &lt;h5&gt;C Programming&lt;/h5&gt;
+                &lt;p class=&quot;text-muted&quot;&gt;
+                    Learn programming concepts and problem solving.
+                &lt;/p&gt;
+                &lt;span class=&quot;badge bg-success&quot;&gt;Active&lt;/span&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+        &lt;div class=&quot;col-12 col-md-6 col-lg-4&quot;&gt;
+            &lt;div class=&quot;course-card&quot;&gt;
+                &lt;h5&gt;Mathematics&lt;/h5&gt;
+                &lt;p class=&quot;text-muted&quot;&gt;
+                    Study linear algebra and calculus.
+                &lt;/p&gt;
+                &lt;span class=&quot;badge bg-warning text-dark&quot;&gt;
+                    In Progress
+                &lt;/span&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+    &lt;!-- Student Profile Form --&gt;
+    &lt;div class=&quot;profile-box mb-4&quot;&gt;
+        &lt;div class=&quot;profile-heading&quot;&gt;
+            &lt;h4 class=&quot;mb-0&quot;&gt;Student Profile&lt;/h4&gt;
+        &lt;/div&gt;
+        &lt;div class=&quot;p-3&quot;&gt;
+            &lt;form onsubmit=&quot;saveProfile(event)&quot;&gt;
+                &lt;div class=&quot;row g-3&quot;&gt;
+                    &lt;div class=&quot;col-12 col-md-6&quot;&gt;
+                        &lt;label class=&quot;form-label&quot;&gt;Full Name&lt;/label&gt;
+                        &lt;input type=&quot;text&quot;
+                               class=&quot;form-control&quot;
+                               placeholder=&quot;Enter your name&quot;
+                               required&gt;
+                    &lt;/div&gt;
+                    &lt;div class=&quot;col-12 col-md-6&quot;&gt;
+                        &lt;label class=&quot;form-label&quot;&gt;Email Address&lt;/label&gt;
+                        &lt;input type=&quot;email&quot;
+                               class=&quot;form-control&quot;
+                               placeholder=&quot;Enter your email&quot;
+                               required&gt;
+                    &lt;/div&gt;
+                    &lt;div class=&quot;col-12 col-md-6&quot;&gt;
+                        &lt;label class=&quot;form-label&quot;&gt;Student ID&lt;/label&gt;
+                        &lt;input type=&quot;text&quot;
+                               class=&quot;form-control&quot;
+                               placeholder=&quot;Enter student ID&quot;
+                               required&gt;
+                    &lt;/div&gt;
+                    &lt;div class=&quot;col-12 col-md-6&quot;&gt;
+                        &lt;label class=&quot;form-label&quot;&gt;Select Course&lt;/label&gt;
+                        &lt;select class=&quot;form-select&quot; required&gt;
+                            &lt;option value=&quot;&quot;&gt;Choose your course&lt;/option&gt;
+                            &lt;option&gt;BCA&lt;/option&gt;
+                            &lt;option&gt;B.Tech&lt;/option&gt;
+                            &lt;option&gt;MCA&lt;/option&gt;
+                            &lt;option&gt;BBA&lt;/option&gt;
+                        &lt;/select&gt;
+                    &lt;/div&gt;
+                    &lt;div class=&quot;col-12&quot;&gt;
+                        &lt;label class=&quot;form-label&quot;&gt;Address&lt;/label&gt;
+                        &lt;textarea class=&quot;form-control&quot;
+                                  rows=&quot;3&quot;
+                                  placeholder=&quot;Enter your address&quot;&gt;&lt;/textarea&gt;
+                    &lt;/div&gt;
+                    &lt;div class=&quot;col-12&quot;&gt;
+                        &lt;button type=&quot;submit&quot;
+                                class=&quot;btn btn-primary btn-sm&quot;&gt;
+                            Save Profile
+                        &lt;/button&gt;
+                        &lt;button type=&quot;reset&quot;
+                                class=&quot;btn btn-secondary btn-sm&quot;&gt;
+                            Reset
+                        &lt;/button&gt;
+                    &lt;/div&gt;
+                &lt;/div&gt;
+            &lt;/form&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+&lt;/div&gt;
+&lt;!-- Bootstrap JavaScript --&gt;
+&lt;script src=&quot;https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js&quot;&gt;
+&lt;/script&gt;
+&lt;script&gt;
+    function saveProfile(event) {
+        event.preventDefault();
+        alert(&quot;Student Profile Saved Successfully!&quot;);
+    }
+&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+</body>
+</html>

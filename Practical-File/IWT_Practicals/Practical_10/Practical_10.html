@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Practical 10 - Code</title>
+  <style>
+    body {
+      margin: 24px;
+      background: #ffffff;
+      color: #111111;
+      font-family: "Courier New", Courier, monospace;
+      font-size: 12pt;
+      line-height: 1.45;
+    }
+    pre {
+      margin: 0;
+      padding: 0;
+      background: #ffffff;
+      color: #111111;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      font: inherit;
+    }
+  </style>
+</head>
+<body>
+<pre>Code
+&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+  &lt;meta charset=&quot;UTF-8&quot;&gt;
+  &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
+  &lt;title&gt;Accessible Student Portal&lt;/title&gt;
+  &lt;style&gt;
+    body { font-size: 18px; line-height: 1.6; font-family: Arial, sans-serif; color: #111; background: #fff; }
+    .skip { position: absolute; left: -999px; }
+    .skip:focus { left: 10px; top: 10px; background: #ffeb3b; padding: 8px; }
+    a:focus, button:focus, input:focus, select:focus, textarea:focus {
+      outline: 3px solid #0057d9; outline-offset: 2px;
+    }
+    nav ul { list-style: none; padding: 0; display: flex; gap: 20px; }
+    .btn { background: #0b3d91; color: #fff; padding: 10px 18px; border: 0; font-size: 18px; }
+  &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;a class=&quot;skip&quot; href=&quot;#main&quot;&gt;Skip to main content&lt;/a&gt;
+  &lt;header&gt;
+    &lt;h1&gt;Chitkara University Student Portal&lt;/h1&gt;
+    &lt;nav aria-label=&quot;Main navigation&quot;&gt;
+      &lt;ul&gt;
+        &lt;li&gt;&lt;a href=&quot;#main&quot;&gt;Home&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href=&quot;#courses&quot;&gt;Courses&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href=&quot;#contact&quot;&gt;Contact&lt;/a&gt;&lt;/li&gt;
+      &lt;/ul&gt;
+    &lt;/nav&gt;
+  &lt;/header&gt;
+  &lt;main id=&quot;main&quot; tabindex=&quot;-1&quot;&gt;
+    &lt;section aria-labelledby=&quot;courses&quot;&gt;
+      &lt;h2 id=&quot;courses&quot;&gt;Our Courses&lt;/h2&gt;
+      &lt;figure&gt;
+        &lt;img src=&quot;campus.jpg&quot; width=&quot;320&quot; alt=&quot;Students walking in front of the university main building&quot;&gt;
+        &lt;figcaption&gt;University campus&lt;/figcaption&gt;
+      &lt;/figure&gt;
+    &lt;/section&gt;
+    &lt;section aria-labelledby=&quot;contact&quot;&gt;
+      &lt;h2 id=&quot;contact&quot;&gt;Contact Form&lt;/h2&gt;
+      &lt;form action=&quot;#&quot; method=&quot;post&quot;&gt;
+        &lt;fieldset&gt;
+          &lt;legend&gt;Your details&lt;/legend&gt;
+          &lt;p&gt;&lt;label for=&quot;fn&quot;&gt;Full name &lt;span aria-hidden=&quot;true&quot;&gt;*&lt;/span&gt;&lt;/label&gt;&lt;br&gt;
+             &lt;input id=&quot;fn&quot; name=&quot;fn&quot; type=&quot;text&quot; required aria-required=&quot;true&quot;&gt;&lt;/p&gt;
+          &lt;p&gt;&lt;label for=&quot;em&quot;&gt;Email address&lt;/label&gt;&lt;br&gt;
+             &lt;input id=&quot;em&quot; name=&quot;em&quot; type=&quot;email&quot; aria-describedby=&quot;emhelp&quot;&gt;
+             &lt;small id=&quot;emhelp&quot;&gt;We will never share your email.&lt;/small&gt;&lt;/p&gt;
+          &lt;p&gt;&lt;label for=&quot;ms&quot;&gt;Message&lt;/label&gt;&lt;br&gt;
+             &lt;textarea id=&quot;ms&quot; name=&quot;ms&quot; rows=&quot;4&quot; cols=&quot;40&quot;&gt;&lt;/textarea&gt;&lt;/p&gt;
+        &lt;/fieldset&gt;
+        &lt;button class=&quot;btn&quot; type=&quot;submit&quot;&gt;Send message&lt;/button&gt;
+      &lt;/form&gt;
+      &lt;p role=&quot;status&quot; aria-live=&quot;polite&quot; id=&quot;status&quot;&gt;&lt;/p&gt;
+    &lt;/section&gt;
+  &lt;/main&gt;
+  &lt;footer&gt;&lt;p&gt;&amp;copy; 2026 Muskan - Chitkara University&lt;/p&gt;&lt;/footer&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+</body>
+</html>

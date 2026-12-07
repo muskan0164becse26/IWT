@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Types of CSS</title>
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css">
+  <!-- Internal CSS -->
+  <style>
+    /* Element selector */
+    h2 { color: hsl(150, 60%, 30%); font-size: 1.6em; text-decoration: underline; }
+    p  { width: 80%; margin: 10px auto; font-size: 18px; text-align: justify; }
+    /* ID selector */
+    #box { width: 50vw; margin: 20px auto; padding: 2rem;
+           background: #ffe082; border: 2px dashed #ff6f00; }
+    /* Class selector */
+    .big { font-size: 150%; font-weight: bold; text-shadow: 2px 2px 3px grey; }
+  </style>
+</head>
+<body>
+  <h1>CSS Demonstration by Muskan</h1>
+  <h2>Internal CSS</h2>
+  <p>This paragraph is styled by the internal style sheet.</p>
+  <h2>External CSS</h2>
+  <p class="note">This paragraph uses the .note class from style.css.</p>
+  <h2>Inline CSS</h2>
+  <p style="color: purple; background-color: #e1bee7; font-family: Georgia, serif;">
+    This paragraph is styled using the inline style attribute.
+  </p>
+  <div id="box"><p class="big">Units: px, em, rem, %, vw</p></div>
+</body>
+</html>

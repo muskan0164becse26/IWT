@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CSS Animations</title>
+  <style>
+    body { margin: 0; font-family: Arial, sans-serif; background: #f0f4f8; text-align: center; }
+    /* Keyframe animation: heading slides down */
+    header { padding: 30px; background: #1a237e; color: white; animation: slideDown 1s ease; }
+    @keyframes slideDown {
+      from { opacity: 0; transform: translateY(-50px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    /* Button: transition + transform */
+    button { margin: 25px; padding: 12px 28px; border: none; border-radius: 25px;
+             background: #e91e63; color: white; font-size: 16px; cursor: pointer;
+             transition: transform 0.3s, background 0.3s; }
+    button:hover  { background: #6a1b9a; transform: scale(1.15); }
+    button:active { transform: scale(0.95); }
+    /* Cards */
+    .cards { display: flex; justify-content: center; flex-wrap: wrap; gap: 30px; }
+    .card { width: 230px; padding: 15px; background: white; border-radius: 12px;
+            transition: transform 0.4s, box-shadow 0.4s; }
+    .card:hover { transform: translateY(-12px); box-shadow: 0 12px 25px rgba(0,0,0,0.25); }
+    /* Images: zoom and rotate */
+    .card img { width: 100%; height: 180px; object-fit: contain; transition: transform 0.5s; }
+    .card:hover img { transform: scale(1.1) rotate(5deg); }
+    /* Keyframe animation: bouncing ball */
+    .ball { width: 50px; height: 50px; margin: 50px auto 10px; border-radius: 50%;
+            background: orange; animation: bounce 1s ease-in-out infinite alternate; }
+    @keyframes bounce {
+      from { transform: translateY(0); }
+      to   { transform: translateY(-35px); }
+    }
+    /* Keyframe animation: rotating loader */
+    .loader { width: 40px; height: 40px; margin: 30px auto; border: 6px solid #ccc;
+              border-top-color: #1a237e; border-radius: 50% animation: spin 1s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>CSS Transforms, Transitions and Animations</h1>
+    <p>By Muskan</p>
+  </header>
+  <button type="button">Hover Me</button>
+  <div class="cards">
+    <div class="card">
+      <img src="backpack.jpg" alt="Backpack">
+      <h3>Backpack</h3>
+      <p>Hover to see the effect.</p>
+    </div>
+    <div class="card">
+      <img src="headphones.jpg" alt="Headphones">
+      <h3>Headphones</h3>
+      <p>Hover to see the effect.</p>
+    </div>
+  </div>
+  <div class="ball"></div>
+  <div class="loader"></div>
+</body>
+</html>

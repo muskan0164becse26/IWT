@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Practical 13 - Code</title>
+  <style>
+    body {
+      margin: 24px;
+      background: #ffffff;
+      color: #111111;
+      font-family: "Courier New", Courier, monospace;
+      font-size: 12pt;
+      line-height: 1.45;
+    }
+    pre {
+      margin: 0;
+      padding: 0;
+      background: #ffffff;
+      color: #111111;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      font: inherit;
+    }
+  </style>
+</head>
+<body>
+<pre>Code
+&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+  &lt;meta charset=&quot;UTF-8&quot;&gt;
+  &lt;title&gt;Product Card&lt;/title&gt;
+  &lt;style&gt;
+    * { box-sizing: border-box; }
+    body { background: #eceff1; font-family: Arial, sans-serif; margin: 0; padding: 30px; }
+    .card {
+      width: 260px;
+      height: 360px;
+      margin: 20px;
+      padding: 15px;
+      border: 2px solid #455a64;
+      border-radius: 10px;
+      background-color: #ffffff;
+      display: inline-block;
+      vertical-align: top;
+      box-shadow: 4px 4px 10px rgba(0,0,0,0.25);
+    }
+    .card img { width: 100%; height: 160px; border: 1px solid #ccc; }
+    .card h3 { margin: 10px 0 5px; color: #263238; }
+    .card p  { margin: 0 0 10px; font-size: 14px; }
+    .price   { font-size: 20px; color: #d84315; font-weight:  bold; }  
+    .buy {
+      display: block; width: 100%; padding: 10px;
+      background: #00796b; color: #fff; border: none;
+      border-radius: 5px; cursor: pointer;
+    }
+    /* box-sizing demo */
+    .b1 { width: 200px; padding: 20px; border: 5px solid red;
+          box-sizing: content-box; background: #ffcdd2; }
+    .b2 { width: 200px; padding: 20px; border: 5px solid green;
+          box-sizing: border-box; background: #c8e6c9; }
+  &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;div class=&quot;card&quot;&gt;
+    &lt;img src=&quot;headphones.jpg&quot; alt=&quot;Headphones&quot;&gt;
+    &lt;h3&gt;Wireless Headphones&lt;/h3&gt;
+    &lt;p&gt;Noise cancelling, 20 hours battery life.&lt;/p&gt;
+    &lt;p class=&quot;price&quot;&gt;&amp;#8377; 1,999&lt;/p&gt;
+    &lt;button class=&quot;buy&quot;&gt;Buy Now&lt;/button&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;card&quot;&gt;
+    &lt;img src=&quot;bag.jpg&quot; alt=&quot;Backpack&quot;&gt;
+    &lt;h3&gt;College Backpack&lt;/h3&gt;
+    &lt;p&gt;Water resistant with laptop compartment.&lt;/p&gt;
+    &lt;p class=&quot;price&quot;&gt;&amp;#8377; 899&lt;/p&gt;
+    &lt;button class=&quot;buy&quot;&gt;Buy Now&lt;/button&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;b1&quot;&gt;content-box (total width = 250px)&lt;/div&gt;&lt;br&gt;
+  &lt;div class=&quot;b2&quot;&gt;border-box (total width = 200px)&lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+</body>
+</html>

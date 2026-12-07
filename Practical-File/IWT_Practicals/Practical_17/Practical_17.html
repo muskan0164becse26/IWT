@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Practical 17 - Code</title>
+  <style>
+    body {
+      margin: 24px;
+      background: #ffffff;
+      color: #111111;
+      font-family: "Courier New", Courier, monospace;
+      font-size: 12pt;
+      line-height: 1.45;
+    }
+    pre {
+      margin: 0;
+      padding: 0;
+      background: #ffffff;
+      color: #111111;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      font: inherit;
+    }
+  </style>
+</head>
+<body>
+<pre>Code
+&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+  &lt;meta charset=&quot;UTF-8&quot;&gt;
+  &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+  &lt;title&gt;CSS Animations&lt;/title&gt;
+  &lt;style&gt;
+    body { margin: 0; font-family: Arial, sans-serif; background: #f0f4f8; text-align: center; }
+    /* Keyframe animation: heading slides down */
+    header { padding: 30px; background: #1a237e; color: white; animation: slideDown 1s ease; }
+    @keyframes slideDown {
+      from { opacity: 0; transform: translateY(-50px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    /* Button: transition + transform */
+    button { margin: 25px; padding: 12px 28px; border: none; border-radius: 25px;
+             background: #e91e63; color: white; font-size: 16px; cursor: pointer;
+             transition: transform 0.3s, background 0.3s; }
+    button:hover  { background: #6a1b9a; transform: scale(1.15); }
+    button:active { transform: scale(0.95); }
+    /* Cards */
+    .cards { display: flex; justify-content: center; flex-wrap: wrap; gap: 30px; }
+    .card { width: 230px; padding: 15px; background: white; border-radius: 12px;
+            transition: transform 0.4s, box-shadow 0.4s; }
+    .card:hover { transform: translateY(-12px); box-shadow: 0 12px 25px rgba(0,0,0,0.25); }
+    /* Images: zoom and rotate */
+    .card img { width: 100%; height: 180px; object-fit: contain; transition: transform 0.5s; }
+    .card:hover img { transform: scale(1.1) rotate(5deg); }
+    /* Keyframe animation: bouncing ball */
+    .ball { width: 50px; height: 50px; margin: 50px auto 10px; border-radius: 50%;
+            background: orange; animation: bounce 1s ease-in-out infinite alternate; }
+    @keyframes bounce {
+      from { transform: translateY(0); }
+      to   { transform: translateY(-35px); }
+    }
+    /* Keyframe animation: rotating loader */
+    .loader { width: 40px; height: 40px; margin: 30px auto; border: 6px solid #ccc;
+              border-top-color: #1a237e; border-radius: 50% animation: spin 1s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+  &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;header&gt;
+    &lt;h1&gt;CSS Transforms, Transitions and Animations&lt;/h1&gt;
+    &lt;p&gt;By Muskan&lt;/p&gt;
+  &lt;/header&gt;
+  &lt;button type=&quot;button&quot;&gt;Hover Me&lt;/button&gt;
+  &lt;div class=&quot;cards&quot;&gt;
+    &lt;div class=&quot;card&quot;&gt;
+      &lt;img src=&quot;backpack.jpg&quot; alt=&quot;Backpack&quot;&gt;
+      &lt;h3&gt;Backpack&lt;/h3&gt;
+      &lt;p&gt;Hover to see the effect.&lt;/p&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;card&quot;&gt;
+      &lt;img src=&quot;headphones.jpg&quot; alt=&quot;Headphones&quot;&gt;
+      &lt;h3&gt;Headphones&lt;/h3&gt;
+      &lt;p&gt;Hover to see the effect.&lt;/p&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;ball&quot;&gt;&lt;/div&gt;
+  &lt;div class=&quot;loader&quot;&gt;&lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+</body>
+</html>

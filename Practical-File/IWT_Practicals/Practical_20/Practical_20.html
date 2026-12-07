@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Practical 20 - Code</title>
+  <style>
+    body {
+      margin: 24px;
+      background: #ffffff;
+      color: #111111;
+      font-family: "Courier New", Courier, monospace;
+      font-size: 12pt;
+      line-height: 1.45;
+    }
+    pre {
+      margin: 0;
+      padding: 0;
+      background: #ffffff;
+      color: #111111;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      font: inherit;
+    }
+  </style>
+</head>
+<body>
+<pre>original.html (code with errors)
+&lt;html&gt;
+&lt;head&gt;
+    &lt;title&gt;Chitkara University Events
+    &lt;style&gt;
+        body {
+            background-color: lightblue
+            font-family: Arial;
+        }
+        nav {
+            display: flex;
+            justify-content: centre;
+        }
+        .hero {
+            text-align: centre;
+            padding: 50px;
+        }
+        .event-container {
+            display: grid;
+            grid-template-columns: repeat(3 1fr);
+        }
+        .event-card {
+            width: 300 px;
+            colour: red;
+            margin: auto;
+        }
+        .event-card img {
+            width: 100%;
+            height: 200px
+        }
+        footer {
+            background-color: navy;
+            color: white;
+        }
+    &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;header&gt;
+        &lt;h1&gt;Chitkara University Events&lt;/h1&gt;
+        &lt;p&gt;Celebrate Learning, Creativity and Innovation&lt;/p&gt;
+    &lt;/header&gt;
+    &lt;nav&gt;
+        &lt;a href=&quot;home.htm&quot;&gt;Home&lt;/a&gt;
+        &lt;a href=&quot;events.htm&quot;&gt;Events&lt;/a&gt;
+        &lt;a href=&quot;gallery.htm&quot;&gt;Gallery&lt;/a&gt;
+        &lt;a href=&quot;#contact&quot;&gt;Contact&lt;/a&gt;
+    &lt;/nav&gt;
+    &lt;div class=&quot;hero&quot;&gt;
+        &lt;h2&gt;Welcome to Our College Events&lt;/h2&gt;
+        &lt;p&gt;Discover exciting cultural festivals and celebrations.&lt;/p&gt;
+        &lt;a href=&quot;#event&quot; class=&quot;btn&quot;&gt;Explore Events&lt;/a&gt;
+    &lt;/div&gt;
+    &lt;section id=&quot;events&quot;&gt;
+        &lt;h2&gt;Upcoming Events&lt;/h2&gt;
+        &lt;div class=&quot;event-container&quot;&gt;
+            &lt;div class=&quot;event-card&quot;&gt;
+                &lt;img src=&quot;cultural.jpg&quot;&gt;
+                &lt;h3&gt;Annual Cultural Fest&lt;/h3&gt;
+                &lt;p&gt;Enjoy music, dance and performances.&lt;/p&gt;
+                &lt;a href=&quot;#contact&quot;&gt;Know More&lt;/a&gt;
+            &lt;/div&gt;
+            &lt;div class=&quot;event-card&quot;&gt;
+                &lt;img src=&quot;technical.jpg&quot;&gt;
+                &lt;h3&gt;Technical Fest&lt;/h3&gt;
+                &lt;p&gt;Explore coding competitions and projects.&lt;/p&gt;
+                &lt;a href=&quot;#contact&quot;&gt;Know More&lt;/a&gt;
+            &lt;/div&gt;
+            &lt;div class=&quot;event-card&quot;&gt;
+                &lt;img src=&quot;sports.jpg&quot;&gt;
+                &lt;h3&gt;Sports Day&lt;/h3&gt;
+                &lt;p&gt;Participate in indoor and outdoor games.&lt;/p&gt;
+                &lt;a href=&quot;#contact&quot;&gt;Know More&lt;/a&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/section&gt;
+    &lt;section id=&quot;gallery&quot;&gt;
+        &lt;h2&gt;Event Gallery&lt;/h2&gt;
+        &lt;img src=&quot;gallery1.jpg&quot;&gt;
+        &lt;img src=&quot;gallery2.jpg&quot;&gt;
+        &lt;img src=&quot;gallery3.jpg&quot;&gt;
+    &lt;/section&gt;
+    &lt;section id=&quot;contact&quot;&gt;
+        &lt;h2&gt;Contact Us&lt;/h2&gt;
+        &lt;p&gt;Email: event@college.com&lt;/p&gt;
+        &lt;a href=&quot;mailto:event@college.com&quot;&gt;Contact Event Team&lt;/a&gt;
+    &lt;/section&gt;
+    &lt;footer&gt;
+        &lt;p&gt;© 2026 ABC College. All Rights Reserved.&lt;/p&gt;
+    &lt;/footer&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+fixed.html (corrected code)
+&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+    &lt;meta charset=&quot;UTF-8&quot;&gt;
+    &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
+    &lt;title&gt;Chitkara University Events&lt;/title&gt;
+    &lt;style&gt;
+        /* General Styling */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6fb;
+            color: #222;
+        }
+        /* Header */
+        header {
+            background-color: #203d76;
+            color: white;
+            text-align: center;
+            padding: 18px;
+        }
+        header h1 {
+            font-size: 28px;
+            margin-bottom: 5px;
+        }
+        header p {
+            font-size: 13px;
+        }
+        /* Navigation */
+        nav {
+            background-color: #315493;
+            text-align: center;
+            padding: 12px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-size: 14px;
+        }
+        nav a:hover {
+            color: #ffd166;
+            text-decoration: underline;
+        }
+        /* Welcome Section */
+        .hero {
+            background-color: #dce9f8;
+            text-align: center;
+            padding: 55px 20px;
+        }
+        .hero h2 {
+            color: #203d76;
+            font-size: 28px;
+            margin-bottom: 15px;
+        }
+        .hero p {
+            margin-bottom: 20px;
+            color: #555;
+        }
+        .btn {
+            display: inline-block;
+            background-color: #203d76;
+            color: white;
+            padding: 11px 22px;
+            text-decoration: none;
+            border-radius: 5px;
+            border: none;
+            cursor: pointer;
+        }
+        .btn:hover {
+            background-color: #4268aa;
+        }
+        /* Common Section */
+        section {
+            padding: 35px 20px;
+            text-align: center;
+        }
+        section h2 {
+            color: #203d76;
+            margin-bottom: 12px;
+        }
+        .subtitle {
+            color: #555;
+            margin-bottom: 25px;
+            font-size: 14px;
+        }
+        .content {
+            max-width: 1000px;
+            margin: auto;
+        }
+        /* Event Cards */
+        .event-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+        .event-card {
+            background: white;
+            padding: 12px;
+            border-radius: 8px;
+            box-shadow: 0 2px 7px rgba(0,0,0,0.15);
+            transition: transform 0.3s;
+        }
+        .event-card:hover {
+            transform: translateY(-5px);
+        }
+        .event-card img {
+            width: 100%;
+            height: 190px;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+        .event-card h3 {
+            color: #203d76;
+            margin: 12px 0 8px;
+        }
+        .event-card p {
+            font-size: 14px;
+            color: #555;
+            margin-bottom: 15px;
+        }
+        /* Gallery */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+        .gallery img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 7px;
+            box-shadow: 0 2px 7px rgba(0,0,0,0.2);
+            transition: transform 0.3s;
+        }
+        .gallery img:hover {
+            transform: scale(1.04);
+        }
+        /* Contact Section */
+        .contact {
+            background-color: #e2edf9;
+            max-width: 850px;
+            margin: 20px auto;
+            padding: 30px;
+            border-radius: 8px;
+        }
+        .contact p {
+            margin: 15px 0;
+        }
+        /* Footer */
+        footer {
+            background-color: #203d76;
+            color: white;
+            text-align: center;
+            padding: 18px;
+            margin-top: 25px;
+            font-size: 13px;
+        }
+        /* Tablet Responsive */
+        @media screen and (max-width: 768px) {
+            .event-container,
+            .gallery {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .hero h2 {
+                font-size: 23px;
+            }
+        }
+        /* Mobile Responsive */
+        @media screen and (max-width: 500px) {
+            header h1 {
+                font-size: 21px;
+            }
+            nav a {
+                margin: 0 6px;
+                font-size: 12px;
+            }
+            .event-container,
+            .gallery {
+                grid-template-columns: 1fr;
+            }
+            .hero {
+                padding: 35px 15px;
+            }
+            .hero h2 {
+                font-size: 21px;
+            }
+            .event-card img,
+            .gallery img {
+                height: 200px;
+            }
+        }
+    &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;!-- Header --&gt;
+    &lt;header id=&quot;home&quot;&gt;
+        &lt;h1&gt;Chitkara University Events&lt;/h1&gt;
+        &lt;p&gt;Celebrate Learning, Creativity and Innovation&lt;/p&gt;
+    &lt;/header&gt;
+    &lt;!-- Navigation --&gt;
+    &lt;nav&gt;
+        &lt;a href=&quot;#home&quot;&gt;Home&lt;/a&gt;
+        &lt;a href=&quot;#events&quot;&gt;Events&lt;/a&gt;
+        &lt;a href=&quot;#gallery&quot;&gt;Gallery&lt;/a&gt;
+        &lt;a href=&quot;#contact&quot;&gt;Contact&lt;/a&gt;
+    &lt;/nav&gt;
+    &lt;!-- Welcome Section --&gt;
+    &lt;div class=&quot;hero&quot;&gt;
+        &lt;h2&gt;Welcome to Our College Events&lt;/h2&gt;
+        &lt;p&gt;
+            Discover exciting cultural festivals,
+            technical competitions and celebrations.
+        &lt;/p&gt;
+        &lt;a href=&quot;#events&quot; class=&quot;btn&quot;&gt;Explore Events&lt;/a&gt;
+    &lt;/div&gt;
+    &lt;!-- Upcoming Events --&gt;
+    &lt;section id=&quot;events&quot;&gt;
+        &lt;div class=&quot;content&quot;&gt;
+            &lt;h2&gt;Upcoming Events&lt;/h2&gt;
+            &lt;p class=&quot;subtitle&quot;&gt;
+                Explore our exciting college activities.
+            &lt;/p&gt;
+            &lt;div class=&quot;event-container&quot;&gt;
+                &lt;div class=&quot;event-card&quot;&gt;
+                    &lt;img src=&quot;https://images.unsplash.com/photo-1501386761578-eac5c94b800a?w=600&quot;
+                         alt=&quot;Annual Cultural Festival&quot;&gt;
+                    &lt;h3&gt;Annual Cultural Fest&lt;/h3&gt;
+                    &lt;p&gt;
+                        Enjoy music, dance, art and exciting performances.
+                    &lt;/p&gt;
+                    &lt;a href=&quot;#contact&quot; class=&quot;btn&quot;&gt;Know More&lt;/a&gt;
+                &lt;/div&gt;
+                &lt;div class=&quot;event-card&quot;&gt;
+                    &lt;img src=&quot;https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600&quot;
+                         alt=&quot;Technical Festival&quot;&gt;
+                    &lt;h3&gt;Technical Fest&lt;/h3&gt;
+                    &lt;p&gt;
+                        Explore coding competitions, projects and innovation.
+                    &lt;/p&gt;
+                    &lt;a href=&quot;#contact&quot; class=&quot;btn&quot;&gt;Know More&lt;/a&gt;
+                &lt;/div&gt;
+                &lt;div class=&quot;event-card&quot;&gt;
+                    &lt;imgsrc=&quot;https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=600&quot;
+                         alt=&quot;Sports Day&quot;&gt;
+                    &lt;h3&gt;Sports Day&lt;/h3&gt;
+                    &lt;p&gt;
+                        Participate in exciting indoor and outdoor games.
+                    &lt;/p&gt;
+                    &lt;a href=&quot;#contact&quot; class=&quot;btn&quot;&gt;Know More&lt;/a&gt;
+                &lt;/div&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/section&gt;
+    &lt;!-- Event Gallery --&gt;
+    &lt;section id=&quot;gallery&quot;&gt;
+        &lt;div class=&quot;content&quot;&gt;
+            &lt;h2&gt;Event Gallery&lt;/h2&gt;
+            &lt;p class=&quot;subtitle&quot;&gt;
+                Explore memorable moments from our college events.
+            &lt;/p&gt;
+            &lt;div class=&quot;gallery&quot;&gt;
+                &lt;imgsrc=&quot;https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=600&quot;
+                     alt=&quot;College cultural celebration&quot;&gt;
+                &lt;imgsrc=&quot;https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=600&quot;
+                     alt=&quot;College event celebration&quot;&gt;
+                &lt;imgsrc=&quot;https://images.unsplash.com/photo-1523580494863-6f3031224c94?w=600&quot;
+                     alt=&quot;College students&quot;&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/section&gt;
+    &lt;!-- Contact Section --&gt;
+    &lt;section id=&quot;contact&quot;&gt;
+        &lt;div class=&quot;contact&quot;&gt;
+            &lt;h2&gt;Contact Us&lt;/h2&gt;
+            &lt;p&gt;Email: event@college.com&lt;/p&gt;
+            &lt;a href=&quot;mailto:event@college.com&quot; class=&quot;btn&quot;&gt;
+                Contact Event Team
+            &lt;/a&gt;
+        &lt;/div&gt;
+    &lt;/section&gt;
+    &lt;!-- Footer --&gt;
+    &lt;footer&gt;
+        &lt;p&gt;
+            &amp;copy; 2026 ABC College. All Rights Reserved.
+        &lt;/p&gt;
+    &lt;/footer&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+</body>
+</html>

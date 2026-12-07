@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Practical 15 - Code</title>
+  <style>
+    body {
+      margin: 24px;
+      background: #ffffff;
+      color: #111111;
+      font-family: "Courier New", Courier, monospace;
+      font-size: 12pt;
+      line-height: 1.45;
+    }
+    pre {
+      margin: 0;
+      padding: 0;
+      background: #ffffff;
+      color: #111111;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      font: inherit;
+    }
+  </style>
+</head>
+<body>
+<pre>Code
+&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+&lt;meta charset=&quot;UTF-8&quot;&gt;
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
+&lt;title&gt;Student Registration&lt;/title&gt;
+&lt;style&gt;
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background: #eaf1ff;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+/* Registration Form */
+.container {
+    width: 90%;
+    max-width: 480px;
+    background: white;
+    padding: 45px 32px;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.25);
+}
+/* Heading */
+h1 {
+    text-align: center;
+    color: #243b70;
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+.line {
+    width: 75px;
+    height: 4px;
+    background: #e5a72e;
+    margin: 0 auto 25px;
+    border-radius: 5px;
+}
+.subtitle {
+    text-align: center;
+    color: #666;
+    font-size: 1rem;
+    margin-bottom: 20px;
+}
+/* Form Elements */
+.form-group {
+    margin-bottom: 17px;
+}
+label {
+    display: block;
+    font-weight: bold;
+    font-size: 1rem;
+    margin-bottom: 8px;
+    color: #111;
+}
+input, select {
+    width: 100%;
+    padding: 13px;
+    border: 2px solid #ddd;
+    border-radius: 7px;
+    font-size: 0.9rem;
+    background: white;
+}
+input:focus, select:focus {
+    outline: none;
+    border-color: #243b70;
+}
+/* Button */
+button {
+    width: 100%;
+    padding: 14px;
+    background: #293f75;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-top: 8px;
+}
+button:hover {
+    background: #172b55;
+}
+/* Footer */
+.footer {
+    text-align: center;
+    color: #777;
+    margin-top: 22px;
+    font-size: 0.9rem;
+}
+/* Tablet Breakpoint */
+@media screen and (max-width: 768px) {
+    .container {
+        width: 85%;
+        padding: 35px 25px;
+    }
+    h1 {
+        font-size: 1.7rem;
+    }
+}
+/* Mobile Breakpoint */
+@media screen and (max-width: 480px) {
+    body {
+        padding: 12px;
+    }
+    .container {
+        width: 100%;
+        padding: 28px 20px;
+    }
+    h1 {
+        font-size: 1.5rem;
+    }
+    label {
+        font-size: 0.9rem;
+    }
+    input, select {
+        padding: 11px;
+    }
+    button {
+        padding: 12px;
+    }
+}
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;div class=&quot;container&quot;&gt;
+    &lt;h1&gt;Student Registration&lt;/h1&gt;
+    &lt;div class=&quot;line&quot;&gt;&lt;/div&gt;
+    &lt;p class=&quot;subtitle&quot;&gt;
+        ⭐ Create Your Student Account
+    &lt;/p&gt;
+    &lt;form onsubmit=&quot;registerStudent(event)&quot;&gt;
+        &lt;div class=&quot;form-group&quot;&gt;
+            &lt;label&gt;Full Name&lt;/label&gt;
+            &lt;input type=&quot;text&quot;
+                   placeholder=&quot;Enter your name&quot;
+                   required&gt;
+        &lt;/div&gt;
+        &lt;div class=&quot;form-group&quot;&gt;
+            &lt;label&gt;Email Address&lt;/label&gt;
+            &lt;input type=&quot;email&quot;
+                   placeholder=&quot;Enter your email&quot;
+                   required&gt;
+        &lt;/div&gt;
+        &lt;div class=&quot;form-group&quot;&gt;
+            &lt;label&gt;Course&lt;/label&gt;
+            &lt;select required&gt;
+                &lt;option value=&quot;&quot;&gt;Select Course&lt;/option&gt;
+                &lt;option&gt;BCA&lt;/option&gt;
+                &lt;option&gt;B.Tech&lt;/option&gt;
+                &lt;option&gt;MCA&lt;/option&gt;
+                &lt;option&gt;B.Sc&lt;/option&gt;
+                &lt;option&gt;BBA&lt;/option&gt;
+            &lt;/select&gt;
+        &lt;/div&gt;
+        &lt;div class=&quot;form-group&quot;&gt;
+            &lt;label&gt;Phone Number&lt;/label&gt;
+            &lt;input type=&quot;tel&quot;
+                   placeholder=&quot;Enter phone number&quot;
+                   pattern=&quot;[0-9]{10}&quot;
+                   required&gt;
+        &lt;/div&gt;
+        &lt;button type=&quot;submit&quot;&gt;
+            Register Now
+        &lt;/button&gt;
+    &lt;/form&gt;
+    &lt;p class=&quot;footer&quot;&gt;
+        Welcome to Student Registration Portal ✔
+    &lt;/p&gt;
+&lt;/div&gt;
+&lt;script&gt;
+function registerStudent(event) {
+    event.preventDefault();
+    alert(&quot;Registration Successful!&quot;);
+}
+&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+</body>
+</html>

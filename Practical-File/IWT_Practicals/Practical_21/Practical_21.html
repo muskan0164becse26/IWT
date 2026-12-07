@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Practical 21 - Code</title>
+  <style>
+    body {
+      margin: 24px;
+      background: #ffffff;
+      color: #111111;
+      font-family: "Courier New", Courier, monospace;
+      font-size: 12pt;
+      line-height: 1.45;
+    }
+    pre {
+      margin: 0;
+      padding: 0;
+      background: #ffffff;
+      color: #111111;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      font: inherit;
+    }
+  </style>
+</head>
+<body>
+<pre>Code
+&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+&lt;meta charset=&quot;UTF-8&quot;&gt;
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
+
+&lt;title&gt;Chitkara University Campus Fest 2026&lt;/title&gt;
+
+&lt;style&gt;
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f3f3f3;
+    color: #222;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 30px 35px;
+    background: white;
+    min-height: 100vh;
+}
+
+header {
+    border-bottom: 3px solid #b5121b;
+    padding-bottom: 15px;
+}
+
+header h1 {
+    color: #b5121b;
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #555;
+    font-size: 16px;
+}
+
+h2 {
+    font-size: 25px;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+/* Gallery */
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 6px;
+    display: block;
+}
+
+.gallery-item p {
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* Video section */
+
+.video-section {
+    margin-top: 35px;
+}
+
+.video-link {
+    display: block;
+    position: relative;
+    text-decoration: none;
+    color: white;
+}
+
+.video-link img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 6px;
+    display: block;
+}
+
+.play-button {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: #b5121b;
+    color: white;
+    padding: 18px 28px;
+    border-radius: 8px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.video-caption {
+    margin-top: 12px;
+    color: #555;
+    font-size: 15px;
+}
+
+footer {
+    margin-top: 35px;
+    padding: 18px;
+    background: #b5121b;
+    color: white;
+    text-align: center;
+}
+
+/* Responsive design */
+
+@media (max-width: 650px) {
+
+    .container {
+        padding: 18px;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-item img {
+        height: 230px;
+    }
+
+    .video-link img {
+        height: 240px;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+}
+&lt;/style&gt;
+&lt;/head&gt;
+
+&lt;body&gt;
+
+&lt;div class=&quot;container&quot;&gt;
+
+    &lt;!-- Header --&gt;
+
+    &lt;header&gt;
+        &lt;h1&gt;Chitkara University&lt;/h1&gt;
+
+        &lt;p&gt;
+            Campus Fest 2026 - Technical, Cultural &amp; Sports Events
+        &lt;/p&gt;
+    &lt;/header&gt;
+
+    &lt;!-- Event Gallery --&gt;
+
+    &lt;h2&gt;Event Gallery&lt;/h2&gt;
+
+    &lt;div class=&quot;gallery&quot;&gt;
+
+        &lt;!-- Technical and Student Activities --&gt;
+
+        &lt;div class=&quot;gallery-item&quot;&gt;
+
+            &lt;img
+            src=&quot;https://chitkara.edu.in/litfest/images/gallery/gallery2025/c1gallery7.png&quot;
+            alt=&quot;Chitkara University students&quot;
+            loading=&quot;lazy&quot;&gt;
+
+            &lt;p&gt;Technical &amp; Student Activities&lt;/p&gt;
+
+        &lt;/div&gt;
+
+        &lt;!-- Cultural Night --&gt;
+
+        &lt;div class=&quot;gallery-item&quot;&gt;
+
+            &lt;img
+            src=&quot;https://chitkara.edu.in/litfest/images/gallery/gallery2025/c1gallery3.png&quot;
+            alt=&quot;Live music performance at Chitkara University&quot;
+            loading=&quot;lazy&quot;&gt;
+
+            &lt;p&gt;Cultural Night&lt;/p&gt;
+
+        &lt;/div&gt;
+
+        &lt;!-- Campus Events --&gt;
+
+        &lt;div class=&quot;gallery-item&quot;&gt;
+
+            &lt;img
+            src=&quot;https://chitkara.edu.in/litfest/images/gallery/gallery2025/c1gallery2.png&quot;
+            alt=&quot;Chitkara University campus event&quot;
+            loading=&quot;lazy&quot;&gt;
+
+            &lt;p&gt;Campus Events&lt;/p&gt;
+
+        &lt;/div&gt;
+
+        &lt;!-- Guest Sessions --&gt;
+
+        &lt;div class=&quot;gallery-item&quot;&gt;
+
+            &lt;img
+            src=&quot;https://chitkara.edu.in/litfest/images/gallery/gallery2024/c2gallery1.png&quot;
+            alt=&quot;Chitkara University live event&quot;
+            loading=&quot;lazy&quot;&gt;
+
+            &lt;p&gt;Guest Sessions &amp; Performances&lt;/p&gt;
+
+        &lt;/div&gt;
+
+        &lt;!-- Student Community --&gt;
+
+        &lt;div class=&quot;gallery-item&quot;&gt;
+
+            &lt;img
+            src=&quot;https://chitkara.edu.in/litfest/images/gallery/gallery2025/c1gallery1.png&quot;
+            alt=&quot;Chitkara University cultural event&quot;
+            loading=&quot;lazy&quot;&gt;
+
+            &lt;p&gt;University Celebrations&lt;/p&gt;
+
+        &lt;/div&gt;
+
+        &lt;!-- Cultural Interaction --&gt;
+
+        &lt;div class=&quot;gallery-item&quot;&gt;
+
+            &lt;img
+            src=&quot;https://chitkara.edu.in/litfest/images/gallery/gallery2024/c2gallery2.png&quot;
+            alt=&quot;Chitkara University event interaction&quot;
+            loading=&quot;lazy&quot;&gt;
+
+            &lt;p&gt;Student Interaction&lt;/p&gt;
+
+        &lt;/div&gt;
+
+    &lt;/div&gt;
+
+    &lt;!-- Event Highlight Video --&gt;
+
+    &lt;section class=&quot;video-section&quot;&gt;
+
+        &lt;h2&gt;Event Highlight Video&lt;/h2&gt;
+
+        &lt;a
+        class=&quot;video-link&quot;
+        href=&quot;https://chitkara.edu.in/litfest/&quot;
+        target=&quot;_blank&quot;&gt;
+
+            &lt;img
+            src=&quot;https://chitkara.edu.in/litfest/images/gallery/gallery2025/c1gallery3.png&quot;
+            alt=&quot;Chitkara University live performance&quot;&gt;
+
+            &lt;span class=&quot;play-button&quot;&gt;
+                &amp;#9654; Watch Event
+            &lt;/span&gt;
+
+        &lt;/a&gt;
+
+        &lt;p class=&quot;video-caption&quot;&gt;
+            Click the video image to explore the official
+            Chitkara University event page and event highlights.
+        &lt;/p&gt;
+
+    &lt;/section&gt;
+
+    &lt;!-- Footer --&gt;
+
+    &lt;footer&gt;
+        &amp;copy; 2026 College Event Committee
+    &lt;/footer&gt;
+
+&lt;/div&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+</body>
+</html>

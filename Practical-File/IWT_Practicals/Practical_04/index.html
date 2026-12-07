@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Course Information</title>
+  <style>
+    body { margin: 0; font-family: Arial, sans-serif; background: #f0f4f8; color: #222; }
+    header { padding: 20px; text-align: center; background: #0d47a1; color: white; }
+    nav { display: flex; justify-content: center; gap: 25px; padding: 12px; background: white; }
+    nav a { color: #0d47a1; font-weight: bold; text-decoration: none; }
+    nav a:hover { text-decoration: underline; }
+    section { max-width: 700px; margin: 20px auto; padding: 15px 25px; background: white; }
+    h2 { color: #0d47a1; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { border: 1px solid #999; padding: 8px; text-align: left; }
+    th { background: #0d47a1; color: white; }
+    footer { padding: 15px; text-align: center; background: #1a1a2e; color: white; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1 id="top">Course Information</h1>
+    <p>B.Tech CSE, Chitkara University</p>
+  </header>
+  <!-- Navigation links -->
+  <nav>
+    <a href="#overview">Overview</a>
+    <a href="#subjects">Subjects</a>
+    <a href="#schedule">Schedule</a>
+    <a href="#links">Useful Links</a>
+  </nav>
+  <section id="overview">
+    <h2>Course Overview</h2>
+    <p>The B.Tech CSE program teaches the following skills:</p>
+    <!-- Unordered list -->
+    <ul>
+      <li>Programming</li>
+      <li>Web Technology</li>
+      <li>Databases</li>
+      <li>Networking</li>
+    </ul>
+  </section>
+  <section id="subjects">
+    <h2>Subjects by Semester</h2>
+    <!-- Ordered list with nested lists -->
+    <ol>
+      <li>Semester 1
+        <ul>
+          <li>Programming in C</li>
+          <li>Mathematics</li>
+          <li>Physics</li>
+        </ul>
+      </li>
+      <li>Semester 2
+        <ul>
+          <li>Data Structures</li>
+          <li>Internet and Web Technology</li>
+          <li>Digital Electronics</li>
+        </ul>
+      </li>
+      <li>Semester 3
+        <ol type="a">
+          <li>Database Management</li>
+          <li>Operating Systems</li>
+          <li>Object Oriented Programming</li>
+        </ol>
+      </li>
+    </ol>
+  </section>
+  <section id="schedule">
+    <h2>Weekly Schedule</h2>
+    <table>
+      <caption>Sample timetable</caption>
+      <thead>
+        <tr><th>Day</th><th>Subject</th><th>Time</th><th>Room</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Monday</td><td>Programming in C</td><td>9:00 - 10:00        </td><td>A101</td></tr>
+        <tr><td>Tuesday</td><td>Web Technology</td><td>10:00 - 11:00</td><td>Lab 2 </td></tr>
+        <tr><td>Wednesday</td><td>Data Structures</td><td>11:00-12:00 </td><td>A103</td></tr>
+        <tr><td>Thursday</td><td>Mathematics</td><td>9:00-10:00 </td><td>A101</td></tr>
+        <tr><td colspan="4">Friday: Practical sessions in the lab</td></tr>
+      </tbody>
+    </table>
+  </section>
+  <section id="links">
+    <h2>Useful Links</h2>
+    <ul>
+      <li><a href="https://www.chitkara.edu.in" target="_blank" rel="noopener">University website</a></li>
+      <li><a href="https://developer.mozilla.org" target="_blank" rel="noopener">MDN Web Docs</a></li>
+      <li><a href="mailto:info@example.com">Email the department</a></li>
+      <li><a href="#top">Back to top</a></li>
+    </ul>
+  </section>
+  <footer>&copy; 2026 Muskan | Course Information Page</footer>
+</body>
+</html>

@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Practical 23 - Code</title>
+  <style>
+    body {
+      margin: 24px;
+      background: #ffffff;
+      color: #111111;
+      font-family: "Courier New", Courier, monospace;
+      font-size: 12pt;
+      line-height: 1.45;
+    }
+    pre {
+      margin: 0;
+      padding: 0;
+      background: #ffffff;
+      color: #111111;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      font: inherit;
+    }
+  </style>
+</head>
+<body>
+<pre>Code
+&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+    &lt;meta charset=&quot;UTF-8&quot;&gt;
+    &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
+    &lt;title&gt;Website Maintenance&lt;/title&gt;
+    &lt;style&gt;
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background-color: #2563eb;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+        nav {
+            background-color: #1e293b;
+            padding: 12px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+        nav a:hover,
+        nav a:focus {
+            color: #facc15;
+        }
+        main {
+            max-width: 1000px;
+            margin: auto;
+            padding: 25px;
+        }
+        section {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+        }
+        h2 {
+            color: #2563eb;
+            margin-bottom: 10px;
+        }
+        button {
+            background-color: #2563eb;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover,
+        button:focus {
+            background-color: #1d4ed8;
+        }
+        a {
+            color: #1d4ed8;
+        }
+        footer {
+            background-color: #1e293b;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+        /* Responsive design */
+        @media (max-width: 600px) {
+            nav a {
+                display: block;
+                margin: 8px;
+            }
+            main {
+                padding: 12px;
+            }
+            header {
+                padding: 18px;
+            }
+        }
+    &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;header&gt;
+        &lt;h1&gt;Website Maintenance&lt;/h1&gt;
+        &lt;p&gt;Updated and Responsive Website&lt;/p&gt;
+    &lt;/header&gt;
+    &lt;nav aria-label=&quot;Main navigation&quot;&gt;
+        &lt;a href=&quot;#home&quot;&gt;Home&lt;/a&gt;
+        &lt;a href=&quot;#about&quot;&gt;About&lt;/a&gt;
+        &lt;a href=&quot;#maintenance&quot;&gt;Maintenance&lt;/a&gt;
+        &lt;a href=&quot;#contact&quot;&gt;Contact&lt;/a&gt;
+    &lt;/nav&gt;
+    &lt;main&gt;
+        &lt;section id=&quot;home&quot;&gt;
+            &lt;h2&gt;Welcome&lt;/h2&gt;
+            &lt;p&gt;
+                Welcome to our updated website.
+                We regularly maintain our website
+                to improve performance and user experience.
+            &lt;/p&gt;
+        &lt;/section&gt;
+        &lt;section id=&quot;about&quot;&gt;
+            &lt;h2&gt;About Website&lt;/h2&gt;
+            &lt;p&gt;
+                This website is created using HTML,
+                CSS and JavaScript. It is designed
+                to work on desktop, tablet and mobile devices.
+            &lt;/p&gt;
+        &lt;/section&gt;
+        &lt;section id=&quot;maintenance&quot;&gt;
+            &lt;h2&gt;Website Maintenance Activities&lt;/h2&gt;
+            &lt;ul&gt;
+                &lt;li&gt;Updating webpage content.&lt;/li&gt;
+                &lt;li&gt;Checking and correcting broken links.&lt;/li&gt;
+                &lt;li&gt;Validating HTML and CSS code.&lt;/li&gt;
+                &lt;li&gt;Improving website accessibility.&lt;/li&gt;
+                &lt;li&gt;Testing responsive design.&lt;/li&gt;
+            &lt;/ul&gt;
+            &lt;br&gt;
+            &lt;button onclick=&quot;checkWebsite()&quot;&gt;
+                Check Website
+            &lt;/button&gt;
+            &lt;p id=&quot;result&quot; aria-live=&quot;polite&quot;&gt;&lt;/p&gt;
+        &lt;/section&gt;
+        &lt;section id=&quot;contact&quot;&gt;
+            &lt;h2&gt;Useful Links&lt;/h2&gt;
+            &lt;p&gt;
+                Visit
+                &lt;a href=&quot;https://www.google.com&quot;&gt;
+                    Google
+                &lt;/a&gt;
+            &lt;/p&gt;
+            &lt;p&gt;
+                Visit
+                &lt;a href=&quot;https://github.com&quot;&gt;
+                    GitHub
+                &lt;/a&gt;
+            &lt;/p&gt;
+        &lt;/section&gt;
+    &lt;/main&gt;
+    &lt;footer&gt;
+        &lt;p&gt;© 2026 Website Maintenance Experiment&lt;/p&gt;
+    &lt;/footer&gt;
+    &lt;script&gt;
+        function checkWebsite() {
+            document.getElementById(&quot;result&quot;).innerHTML =
+                &quot;Website is working successfully!&quot;;
+        }
+    &lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+</body>
+</html>

@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Registration</title>
+<style>
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background: #eaf1ff;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+/* Registration Form */
+.container {
+    width: 90%;
+    max-width: 480px;
+    background: white;
+    padding: 45px 32px;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.25);
+}
+/* Heading */
+h1 {
+    text-align: center;
+    color: #243b70;
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+.line {
+    width: 75px;
+    height: 4px;
+    background: #e5a72e;
+    margin: 0 auto 25px;
+    border-radius: 5px;
+}
+.subtitle {
+    text-align: center;
+    color: #666;
+    font-size: 1rem;
+    margin-bottom: 20px;
+}
+/* Form Elements */
+.form-group {
+    margin-bottom: 17px;
+}
+label {
+    display: block;
+    font-weight: bold;
+    font-size: 1rem;
+    margin-bottom: 8px;
+    color: #111;
+}
+input, select {
+    width: 100%;
+    padding: 13px;
+    border: 2px solid #ddd;
+    border-radius: 7px;
+    font-size: 0.9rem;
+    background: white;
+}
+input:focus, select:focus {
+    outline: none;
+    border-color: #243b70;
+}
+/* Button */
+button {
+    width: 100%;
+    padding: 14px;
+    background: #293f75;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-top: 8px;
+}
+button:hover {
+    background: #172b55;
+}
+/* Footer */
+.footer {
+    text-align: center;
+    color: #777;
+    margin-top: 22px;
+    font-size: 0.9rem;
+}
+/* Tablet Breakpoint */
+@media screen and (max-width: 768px) {
+    .container {
+        width: 85%;
+        padding: 35px 25px;
+    }
+    h1 {
+        font-size: 1.7rem;
+    }
+}
+/* Mobile Breakpoint */
+@media screen and (max-width: 480px) {
+    body {
+        padding: 12px;
+    }
+    .container {
+        width: 100%;
+        padding: 28px 20px;
+    }
+    h1 {
+        font-size: 1.5rem;
+    }
+    label {
+        font-size: 0.9rem;
+    }
+    input, select {
+        padding: 11px;
+    }
+    button {
+        padding: 12px;
+    }
+}
+</style>
+</head>
+<body>
+<div class="container">
+    <h1>Student Registration</h1>
+    <div class="line"></div>
+    <p class="subtitle">
+        ⭐ Create Your Student Account
+    </p>
+    <form onsubmit="registerStudent(event)">
+        <div class="form-group">
+            <label>Full Name</label>
+            <input type="text"
+                   placeholder="Enter your name"
+                   required>
+        </div>
+        <div class="form-group">
+            <label>Email Address</label>
+            <input type="email"
+                   placeholder="Enter your email"
+                   required>
+        </div>
+        <div class="form-group">
+            <label>Course</label>
+            <select required>
+                <option value="">Select Course</option>
+                <option>BCA</option>
+                <option>B.Tech</option>
+                <option>MCA</option>
+                <option>B.Sc</option>
+                <option>BBA</option>
+            </select>
+        </div>
+        <div class="form-group">
+            <label>Phone Number</label>
+            <input type="tel"
+                   placeholder="Enter phone number"
+                   pattern="[0-9]{10}"
+                   required>
+        </div>
+        <button type="submit">
+            Register Now
+        </button>
+    </form>
+    <p class="footer">
+        Welcome to Student Registration Portal ✔
+    </p>
+</div>
+<script>
+function registerStudent(event) {
+    event.preventDefault();
+    alert("Registration Successful!");
+}
+</script>
+</body>
+</html>
